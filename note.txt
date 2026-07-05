@@ -1,0 +1,30 @@
+ada 2 jenis react vite
+
+pake router dan non-router
+
+router kalau full stack
+
+non-router kalau kita pisah be jadi microservioce
+
+
+
+
+Bisa pake blog.$id.tsx
+
+--> dia kalau type /{pake nomor bisa}
+
+ex: blog.$id.tsx
+
+Component lifecycle
+
+
+Perubahan count tidak mentrigger component untuk rerender
+
+1. Mount 
+2. Rerender
+    1. State --> we used this Hook (useState)
+    2. Props
+3. Unmount
+
+
+Sending Data and received data from backend
